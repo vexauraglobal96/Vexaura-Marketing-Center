@@ -1,0 +1,55 @@
+{
+  "your_brand": {
+    "name": "Your Brand",
+    "followers": 124500,
+    "posts_per_week": 9,
+    "engagement_rate": 4.5,
+    "formats": ["Reels", "Carousels", "LinkedIn Posts", "Short Videos"]
+  },
+  "competitors": [
+    {
+      "name": "NovaReach Studio",
+      "followers": 182000,
+      "posts_per_week": 14,
+      "engagement_rate": 3.2,
+      "formats": ["Reels", "Carousels", "Stories"],
+      "top_content": {"title": "Client results carousel", "format": "Instagram carousel", "engagement": "6.1%"},
+      "strengths": ["Very consistent posting schedule", "Large and established audience", "Polished visual branding"],
+      "weaknesses": ["Low engagement per post", "Generic, copy-and-paste captions", "Rarely replies to comments"],
+      "opportunities": ["Win on community engagement and fast replies", "Use real customer stories instead of generic posts"]
+    },
+    {
+      "name": "BrightWave Digital",
+      "followers": 96500,
+      "posts_per_week": 6,
+      "engagement_rate": 5.4,
+      "formats": ["LinkedIn Posts", "Webinars", "Case Studies"],
+      "top_content": {"title": "Quarterly industry report", "format": "LinkedIn document post", "engagement": "9.8%"},
+      "strengths": ["Strong thought leadership", "High-quality case studies", "Good B2B credibility"],
+      "weaknesses": ["Low posting frequency", "No short-form video content", "Weak presence on TikTok and Instagram"],
+      "opportunities": ["Publish more short video content", "Out-post them on LinkedIn with weekly insights"]
+    },
+    {
+      "name": "Pulsar Social",
+      "followers": 241000,
+      "posts_per_week": 21,
+      "engagement_rate": 2.6,
+      "formats": ["Short Videos", "Memes", "Polls"],
+      "top_content": {"title": "Trend challenge video", "format": "TikTok video", "engagement": "5.2%"},
+      "strengths": ["Huge reach through trending content", "Posts almost every day", "Strong TikTok presence"],
+      "weaknesses": ["Low engagement rate", "Little B2B credibility", "No lead generation content"],
+      "opportunities": ["Combine trending formats with useful business tips", "Add clear calls to action to drive leads"]
+    },
+    {
+      "name": "ClearPath Analytics",
+      "followers": 54300,
+      "posts_per_week": 4,
+      "engagement_rate": 6.1,
+      "formats": ["Tutorials", "Webinars", "Newsletters"],
+      "top_content": {"title": "How-to analytics tutorial", "format": "YouTube video", "engagement": "7.4%"},
+      "strengths": ["Educational, high-trust content", "Very engaged audience", "Strong YouTube tutorials"],
+      "weaknesses": ["Small audience", "Posts rarely", "No presence on TikTok or Instagram Reels"],
+      "opportunities": ["Grow reach with short educational clips", "Offer free tools and templates to attract their audience"]
+    }
+  ]
+}

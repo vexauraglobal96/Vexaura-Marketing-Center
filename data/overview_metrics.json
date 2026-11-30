@@ -1,0 +1,42 @@
+{
+  "today": {
+    "visitors": 1840,
+    "reach": 29100,
+    "leads": 14,
+    "engagement": 4.4,
+    "visitors_delta": 6,
+    "reach_delta": 5,
+    "leads_delta": 8,
+    "engagement_delta": -2
+  },
+  "last_7_days": {
+    "visitors": 12600,
+    "reach": 204000,
+    "leads": 96,
+    "engagement": 4.5,
+    "visitors_delta": 11,
+    "reach_delta": 8,
+    "leads_delta": 9,
+    "engagement_delta": -1
+  },
+  "last_30_days": {
+    "visitors": 48230,
+    "reach": 874000,
+    "leads": 342,
+    "engagement": 4.5,
+    "visitors_delta": 18,
+    "reach_delta": 14,
+    "leads_delta": 12,
+    "engagement_delta": 0
+  },
+  "last_90_days": {
+    "visitors": 139500,
+    "reach": 2580000,
+    "leads": 1010,
+    "engagement": 4.6,
+    "visitors_delta": 24,
+    "reach_delta": 22,
+    "leads_delta": 19,
+    "engagement_delta": 1
+  }
+}

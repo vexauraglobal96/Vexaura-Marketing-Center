@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "title": "Behind the scenes: Monday reel",
+    "platform": "Instagram",
+    "format": "Reel",
+    "caption": "A day in the life of our team. See how a simple idea turns into a winning campaign!",
+    "hashtags": "#behindthescenes #teamwork #marketing",
+    "assignee": "Liam",
+    "day_offset": 0,
+    "time": "11:00 AM",
+    "status": "Approved"
+  },
+  {
+    "id": 2,
+    "title": "5 tips to grow your leads",
+    "platform": "LinkedIn",
+    "format": "Post",
+    "caption": "Five simple lead generation tactics every small business can start using today.",
+    "hashtags": "#leadgeneration #b2b #growth",
+    "assignee": "Emma",
+    "day_offset": 0,
+    "time": "02:30 PM",
+    "status": "In Review"
+  },
+  {
+    "id": 3,
+    "title": "Customer success story",
+    "platform": "Facebook",
+    "format": "Post",
+    "caption": "One of our clients grew sales by 40% in just three months. Read the full story.",
+    "hashtags": "#successstory #customerlove",
+    "assignee": "Noah",
+    "day_offset": 0,
+    "time": "06:00 PM",
+    "status": "Scheduled"
+  },
+  {
+    "id": 4,
+    "title": "Product feature carousel",
+    "platform": "Instagram",
+    "format": "Carousel",
+    "caption": "Swipe through our top 5 features and see what makes the difference.",
+    "hashtags": "#productfeatures #saas #ai",
+    "assignee": "Olivia",
+    "day_offset": 1,
+    "time": "10:00 AM",
+    "status": "Draft"
+  },
+  {
+    "id": 5,
+    "title": "Quick marketing hack",
+    "platform": "YouTube",
+    "format": "Short",
+    "caption": "A 30-second marketing hack that can boost your engagement right away.",
+    "hashtags": "#shorts #marketinghacks",
+    "assignee": "Liam",
+    "day_offset": 2,
+    "time": "05:00 PM",
+    "status": "Idea"
+  },
+  {
+    "id": 6,
+    "title": "Trending sound challenge",
+    "platform": "TikTok",
+    "format": "Video",
+    "caption": "Our team takes on the trending challenge. Join in and show us your version!",
+    "hashtags": "#trending #challenge",
+    "assignee": "Emma",
+    "day_offset": 3,
+    "time": "07:30 PM",
+    "status": "Draft"
+  },
+  {
+    "id": 7,
+    "title": "Weekly industry insights",
+    "platform": "LinkedIn",
+    "format": "Post",
+    "caption": "The top 3 marketing trends every business owner should know this week.",
+    "hashtags": "#insights #marketingtrends",
+    "assignee": "Noah",
+    "day_offset": -1,
+    "time": "09:30 AM",
+    "status": "Published"
+  },
+  {
+    "id": 8,
+    "title": "Meet the team story",
+    "platform": "Instagram",
+    "format": "Story",
+    "caption": "Meet the people behind the work. Today's spotlight: Olivia!",
+    "hashtags": "#meettheteam",
+    "assignee": "Olivia",
+    "day_offset": -2,
+    "time": "12:00 PM",
+    "status": "Published"
+  },
+  {
+    "id": 9,
+    "title": "Seasonal offer announcement",
+    "platform": "Facebook",
+    "format": "Post",
+    "caption": "Our special seasonal offer is here. Available for a limited time only!",
+    "hashtags": "#seasonaloffer #sale",
+    "assignee": "Liam",
+    "day_offset": 4,
+    "time": "11:30 AM",
+    "status": "Approved"
+  }
+]

@@ -1,0 +1,60 @@
+{
+  "name": "Vexaura Global",
+  "tagline": "One Intelligent Workspace. Complete Marketing Visibility.",
+  "voice": [
+    "Clear and confident, never arrogant",
+    "Helpful and practical, like a trusted advisor",
+    "Plain English with short sentences",
+    "Friendly but professional"
+  ],
+  "dos": [
+    "Lead with the benefit to the reader",
+    "Back claims with real numbers",
+    "Speak directly to the reader using \"you\"",
+    "Use 3 to 5 relevant hashtags on social posts",
+    "End with one clear call to action"
+  ],
+  "donts": [
+    "Avoid jargon and buzzwords",
+    "Never promise guaranteed results",
+    "Avoid hype words like \"revolutionary\" or \"game-changing\"",
+    "Do not use ALL CAPS or more than one exclamation mark",
+    "Do not make claims about competitors"
+  ],
+  "logo_rules": [
+    "Keep clear space around the logo equal to the height of the letter V",
+    "Use the gradient logo on dark backgrounds only",
+    "Never stretch, rotate or recolor the logo",
+    "Minimum logo width is 120 px on screens"
+  ],
+  "colors": [
+    {"name": "Electric Indigo", "hex": "#6C63FF", "usage": "Primary buttons, highlights and links"},
+    {"name": "Violet", "hex": "#A855F7", "usage": "Gradients and accents"},
+    {"name": "Cyan", "hex": "#22D3EE", "usage": "Data highlights and charts"},
+    {"name": "Midnight", "hex": "#07071A", "usage": "Main dark background"},
+    {"name": "Soft White", "hex": "#F1F2FF", "usage": "Text on dark backgrounds"},
+    {"name": "Slate", "hex": "#8B8FB0", "usage": "Secondary text and labels"},
+    {"name": "Success Green", "hex": "#34D399", "usage": "Positive changes and approvals"},
+    {"name": "Alert Red", "hex": "#F43F5E", "usage": "Warnings and negative changes"}
+  ],
+  "typography": [
+    {"role": "Headings", "font": "Inter", "weight": 800, "size": "2rem", "sample": "One Intelligent Workspace."},
+    {"role": "Subheadings", "font": "Inter", "weight": 600, "size": "1.3rem", "sample": "Complete Marketing Visibility"},
+    {"role": "Body text", "font": "Inter", "weight": 400, "size": "1rem", "sample": "Plain English insights that help you decide what to do next."},
+    {"role": "Captions and labels", "font": "Inter", "weight": 500, "size": "0.85rem", "sample": "Simulated demo data"}
+  ],
+  "assets": [
+    {"id": 1, "name": "Instagram Post - Product Launch", "category": "Social Media Creatives", "format": "PNG", "size": "2.4 MB", "note": "1080 x 1080", "day_offset": -3, "owner": "Olivia"},
+    {"id": 2, "name": "Instagram Story Template", "category": "Social Media Creatives", "format": "PNG", "size": "3.1 MB", "note": "1080 x 1920", "day_offset": -6, "owner": "Olivia"},
+    {"id": 3, "name": "LinkedIn Banner", "category": "Social Media Creatives", "format": "PNG", "size": "1.2 MB", "note": "1584 x 396", "day_offset": -9, "owner": "Emma"},
+    {"id": 4, "name": "Facebook Cover Photo", "category": "Social Media Creatives", "format": "PNG", "size": "1.8 MB", "note": "1640 x 624", "day_offset": -12, "owner": "Olivia"},
+    {"id": 5, "name": "YouTube Thumbnail Set", "category": "Social Media Creatives", "format": "PNG", "size": "4.6 MB", "note": "1280 x 720", "day_offset": -2, "owner": "Liam"},
+    {"id": 6, "name": "Monthly Report Template", "category": "Marketing Templates", "format": "PPTX", "size": "5.2 MB", "note": "16:9 slides", "day_offset": -15, "owner": "Emma"},
+    {"id": 7, "name": "Client Proposal Template", "category": "Marketing Templates", "format": "DOCX", "size": "0.9 MB", "note": "A4 document", "day_offset": -20, "owner": "Emma"},
+    {"id": 8, "name": "Email Newsletter Template", "category": "Marketing Templates", "format": "HTML", "size": "0.2 MB", "note": "600 px wide", "day_offset": -8, "owner": "Noah"},
+    {"id": 9, "name": "Case Study Template", "category": "Marketing Templates", "format": "PDF", "size": "1.5 MB", "note": "A4 document", "day_offset": -25, "owner": "Emma"},
+    {"id": 10, "name": "Black Friday Banner Set", "category": "Campaign Assets", "format": "ZIP", "size": "12.4 MB", "note": "8 banner sizes", "day_offset": -5, "owner": "Olivia"},
+    {"id": 11, "name": "Webinar Promo Video", "category": "Campaign Assets", "format": "MP4", "size": "38.0 MB", "note": "30 seconds", "day_offset": -1, "owner": "Liam"},
+    {"id": 12, "name": "Holiday Sales Push Creatives", "category": "Campaign Assets", "format": "ZIP", "size": "9.8 MB", "note": "Draft files", "day_offset": 0, "owner": "Olivia"}
+  ]
+}

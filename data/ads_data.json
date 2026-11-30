@@ -1,0 +1,47 @@
+{
+  "period": "Last 30 days",
+  "platforms": {
+    "Meta Ads": {
+      "spend": 9840,
+      "impressions": 1420000,
+      "clicks": 31200,
+      "conversions": 412,
+      "revenue": 28700,
+      "campaigns": [
+        {"name": "Retargeting - Website Visitors", "status": "Active", "spend": 3200, "clicks": 11800, "conversions": 168},
+        {"name": "Lookalike - Lead Generation", "status": "Active", "spend": 4100, "clicks": 13400, "conversions": 172},
+        {"name": "Brand Video Views", "status": "Active", "spend": 2540, "clicks": 6000, "conversions": 72}
+      ]
+    },
+    "Google Ads": {
+      "spend": 6200,
+      "impressions": 610000,
+      "clicks": 24400,
+      "conversions": 366,
+      "revenue": 24900,
+      "campaigns": [
+        {"name": "Search - Brand Terms", "status": "Active", "spend": 1500, "clicks": 7200, "conversions": 128},
+        {"name": "Search - Competitor Terms", "status": "Active", "spend": 2300, "clicks": 8100, "conversions": 109},
+        {"name": "Performance Max - Demo Requests", "status": "Active", "spend": 2400, "clicks": 9100, "conversions": 129}
+      ]
+    },
+    "LinkedIn Ads": {
+      "spend": 3100,
+      "impressions": 148000,
+      "clicks": 2960,
+      "conversions": 58,
+      "revenue": 7400,
+      "campaigns": [
+        {"name": "Sponsored Content - Whitepaper", "status": "Active", "spend": 1700, "clicks": 1620, "conversions": 34},
+        {"name": "Message Ads - Webinar", "status": "Paused", "spend": 1400, "clicks": 1340, "conversions": 24}
+      ]
+    }
+  },
+  "alerts": [
+    {"level": "critical", "message": "Meta Ads: the Brand Video Views campaign click-through rate dropped 18% this week. Consider refreshing the creative."},
+    {"level": "warning", "message": "LinkedIn Ads: cost per conversion ($53.45) is more than 3x higher than Google Ads ($16.94)."},
+    {"level": "warning", "message": "Meta Ads: audience frequency has reached 3.4. There is a risk of ad fatigue."},
+    {"level": "info", "message": "Google Ads: the Performance Max campaign is within 10% of its monthly budget cap."},
+    {"level": "good", "message": "Google Ads: ROAS is 4.0x, above the 3.0x target."}
+  ]
+}

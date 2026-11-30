@@ -1,0 +1,40 @@
+{
+  "kpis": {
+    "health_score": ["78/100", 6],
+    "page_speed": ["64/100", -3],
+    "organic_traffic": ["18,330", 14],
+    "backlinks": ["2,460", 9],
+    "referring_domains": ["318", 7],
+    "top10_keywords": ["47", 12]
+  },
+  "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+  "organic_traffic": [9800, 10200, 10900, 11400, 12300, 13100, 13800, 14600, 15400, 16200, 17300, 18330],
+  "issues": [
+    {"issue": "Broken internal links (404 errors)", "severity": "Critical", "category": "Technical", "pages_affected": 7, "fix": "Redirect or update the broken links"},
+    {"issue": "Slow mobile loading (LCP above 4 seconds)", "severity": "Critical", "category": "Technical", "pages_affected": 9, "fix": "Compress images and enable caching"},
+    {"issue": "Missing meta descriptions", "severity": "Warning", "category": "On-page", "pages_affected": 12, "fix": "Write unique 150 to 160 character descriptions"},
+    {"issue": "Missing image alt text", "severity": "Warning", "category": "On-page", "pages_affected": 28, "fix": "Add descriptive alt text to every image"},
+    {"issue": "Duplicate title tags", "severity": "Warning", "category": "On-page", "pages_affected": 5, "fix": "Give each page a unique title"},
+    {"issue": "Missing H1 heading", "severity": "Warning", "category": "On-page", "pages_affected": 4, "fix": "Add one clear H1 to each page"},
+    {"issue": "HTTPS enabled across the whole site", "severity": "Good", "category": "Technical", "pages_affected": 0, "fix": "No action needed"},
+    {"issue": "XML sitemap submitted and valid", "severity": "Good", "category": "Technical", "pages_affected": 0, "fix": "No action needed"},
+    {"issue": "Mobile-friendly layout", "severity": "Good", "category": "Technical", "pages_affected": 0, "fix": "No action needed"},
+    {"issue": "Robots.txt configured correctly", "severity": "Good", "category": "Technical", "pages_affected": 0, "fix": "No action needed"}
+  ],
+  "keywords": [
+    {"keyword": "ai marketing dashboard", "position": 4, "change": 2, "volume": 5400},
+    {"keyword": "social media analytics tool", "position": 7, "change": 1, "volume": 12100},
+    {"keyword": "marketing automation software", "position": 12, "change": -2, "volume": 22000},
+    {"keyword": "content calendar template", "position": 6, "change": 0, "volume": 9800},
+    {"keyword": "seo audit tool", "position": 15, "change": 3, "volume": 14800},
+    {"keyword": "website analytics dashboard", "position": 9, "change": -1, "volume": 6600},
+    {"keyword": "ai content generator", "position": 18, "change": 4, "volume": 33100}
+  ],
+  "backlink_overview": [
+    {"metric": "Total backlinks", "value": "2,460"},
+    {"metric": "Referring domains", "value": "318"},
+    {"metric": "New backlinks (30 days)", "value": "142"},
+    {"metric": "Lost backlinks (30 days)", "value": "38"},
+    {"metric": "Dofollow links", "value": "71%"}
+  ]
+}

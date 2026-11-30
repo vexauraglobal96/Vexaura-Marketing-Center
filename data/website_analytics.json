@@ -1,0 +1,50 @@
+{
+  "kpis": {
+    "visitors": ["48,230", 18],
+    "unique_visitors": ["36,400", 15],
+    "page_views": ["152,800", 21],
+    "sessions": ["61,900", 17],
+    "avg_duration": ["3m 42s", 6],
+    "bounce_rate": ["41.3%", -4],
+    "returning": ["38%", 5],
+    "new_visitors": ["62%", 9]
+  },
+  "daily_visitors": [1480, 1520, 1390, 1610, 1750, 1680, 1420, 1500, 1580, 1720, 1810, 1790, 1650, 1870],
+  "daily_sessions": [1890, 1940, 1780, 2050, 2230, 2140, 1820, 1930, 2010, 2200, 2310, 2280, 2100, 2390],
+  "traffic_sources": {
+    "Organic Search": 38,
+    "Direct": 22,
+    "Social Media": 18,
+    "Paid Advertising": 12,
+    "Referral": 6,
+    "Email Marketing": 4
+  },
+  "devices": {
+    "Mobile": 58,
+    "Desktop": 34,
+    "Tablet": 8
+  },
+  "countries": {
+    "United States": 18400,
+    "United Kingdom": 7200,
+    "Canada": 5900,
+    "Germany": 4300,
+    "Australia": 2800,
+    "France": 2400
+  },
+  "top_pages": [
+    {"page": "/", "views": 41200, "avg_time": "1m 52s", "bounce_rate": "38%"},
+    {"page": "/pricing", "views": 18900, "avg_time": "2m 41s", "bounce_rate": "33%"},
+    {"page": "/features", "views": 15400, "avg_time": "2m 18s", "bounce_rate": "36%"},
+    {"page": "/blog/ai-marketing-guide", "views": 12100, "avg_time": "4m 05s", "bounce_rate": "52%"},
+    {"page": "/contact", "views": 8700, "avg_time": "1m 10s", "bounce_rate": "29%"},
+    {"page": "/about", "views": 6300, "avg_time": "1m 35s", "bounce_rate": "47%"}
+  ],
+  "landing_pages": [
+    {"page": "/", "sessions": 14200, "conversion_rate": "3.1%", "bounce_rate": "44%"},
+    {"page": "/pricing", "sessions": 6100, "conversion_rate": "5.4%", "bounce_rate": "31%"},
+    {"page": "/lp/free-demo", "sessions": 4800, "conversion_rate": "8.9%", "bounce_rate": "27%"},
+    {"page": "/blog/ai-marketing-guide", "sessions": 5200, "conversion_rate": "1.9%", "bounce_rate": "56%"},
+    {"page": "/features", "sessions": 3900, "conversion_rate": "3.6%", "bounce_rate": "39%"}
+  ]
+}

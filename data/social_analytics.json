@@ -1,0 +1,130 @@
+{
+  "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+  "platforms": {
+    "Instagram": {
+      "metrics": {
+        "followers": [48200, 6.4],
+        "reach": [215000, 8.1],
+        "impressions": [342000, 7.3],
+        "engagement_rate": [4.1, -7.0],
+        "likes": [18400, -5.2],
+        "comments": [1250, -3.1],
+        "shares": [980, 2.4],
+        "saves": [2150, 4.6]
+      },
+      "history": [39800, 40600, 41700, 42500, 43600, 44300, 45100, 45900, 46600, 47300, 47800, 48200],
+      "best_time": "Tuesday and Thursday, 6:00 PM",
+      "top_posts": [
+        {"title": "Behind the scenes reel", "engagement": "7.9%"},
+        {"title": "Product feature carousel", "engagement": "6.4%"},
+        {"title": "Customer story reel", "engagement": "5.8%"}
+      ],
+      "weak_posts": [
+        {"title": "Weekly quote graphic", "engagement": "1.2%"},
+        {"title": "Holiday greeting post", "engagement": "1.6%"}
+      ],
+      "countries": {"United States": 46, "United Kingdom": 18, "Canada": 14, "Germany": 9, "Other": 13},
+      "age_groups": {"18-24": 22, "25-34": 41, "35-44": 24, "45+": 13}
+    },
+    "Facebook": {
+      "metrics": {
+        "followers": [31500, 2.1],
+        "reach": [98000, 1.8],
+        "impressions": [156000, 1.2],
+        "engagement_rate": [2.3, -1.5],
+        "likes": [6900, -1.1],
+        "comments": [410, -2.0],
+        "shares": [520, 0.8],
+        "saves": [260, 1.5]
+      },
+      "history": [29200, 29500, 29800, 30100, 30300, 30500, 30700, 30900, 31100, 31200, 31400, 31500],
+      "best_time": "Wednesday, 12:00 PM",
+      "top_posts": [
+        {"title": "Customer success story", "engagement": "4.1%"},
+        {"title": "Seasonal offer announcement", "engagement": "3.6%"},
+        {"title": "Live Q&A recap", "engagement": "3.2%"}
+      ],
+      "weak_posts": [
+        {"title": "Link-only blog share", "engagement": "0.8%"},
+        {"title": "Generic stock photo post", "engagement": "0.9%"}
+      ],
+      "countries": {"United States": 41, "United Kingdom": 17, "Canada": 16, "Germany": 8, "Other": 18},
+      "age_groups": {"18-24": 9, "25-34": 28, "35-44": 33, "45+": 30}
+    },
+    "LinkedIn": {
+      "metrics": {
+        "followers": [12800, 9.8],
+        "reach": [64000, 14.2],
+        "impressions": [98000, 12.5],
+        "engagement_rate": [5.2, 6.3],
+        "likes": [3100, 8.4],
+        "comments": [540, 11.0],
+        "shares": [380, 9.1],
+        "saves": [290, 7.7]
+      },
+      "history": [7600, 8100, 8700, 9200, 9700, 10200, 10700, 11200, 11700, 12100, 12500, 12800],
+      "best_time": "Tuesday to Thursday, 8:30 AM",
+      "top_posts": [
+        {"title": "5 tips to grow your leads", "engagement": "8.3%"},
+        {"title": "Weekly industry insights", "engagement": "7.1%"},
+        {"title": "Founder story post", "engagement": "6.5%"}
+      ],
+      "weak_posts": [
+        {"title": "Event reminder", "engagement": "1.9%"},
+        {"title": "Job opening repost", "engagement": "2.1%"}
+      ],
+      "countries": {"United States": 52, "United Kingdom": 15, "Canada": 12, "Germany": 10, "Other": 11},
+      "age_groups": {"18-24": 8, "25-34": 38, "35-44": 35, "45+": 19}
+    },
+    "TikTok": {
+      "metrics": {
+        "followers": [22600, 15.4],
+        "reach": [410000, 21.0],
+        "impressions": [560000, 19.4],
+        "engagement_rate": [6.8, 3.2],
+        "likes": [41200, 17.5],
+        "comments": [2300, 9.9],
+        "shares": [3900, 22.3],
+        "saves": [5100, 14.8]
+      },
+      "history": [9800, 11000, 12400, 13900, 15300, 16700, 18000, 19300, 20500, 21400, 22000, 22600],
+      "best_time": "Friday and Saturday, 8:00 PM",
+      "top_posts": [
+        {"title": "Trending sound challenge", "engagement": "11.2%"},
+        {"title": "Quick marketing hack", "engagement": "9.4%"},
+        {"title": "Day in the life", "engagement": "8.7%"}
+      ],
+      "weak_posts": [
+        {"title": "Long product walkthrough", "engagement": "2.4%"},
+        {"title": "Static text slideshow", "engagement": "2.9%"}
+      ],
+      "countries": {"United States": 44, "United Kingdom": 19, "Canada": 11, "Germany": 7, "Other": 19},
+      "age_groups": {"18-24": 46, "25-34": 33, "35-44": 14, "45+": 7}
+    },
+    "YouTube": {
+      "metrics": {
+        "followers": [9400, 5.5],
+        "reach": [87000, 6.7],
+        "impressions": [143000, 5.9],
+        "engagement_rate": [3.9, 1.2],
+        "likes": [5200, 4.3],
+        "comments": [620, 3.5],
+        "shares": [410, 2.2],
+        "saves": [780, 3.1]
+      },
+      "history": [6900, 7200, 7500, 7800, 8100, 8400, 8700, 8900, 9100, 9200, 9300, 9400],
+      "best_time": "Saturday, 10:00 AM",
+      "top_posts": [
+        {"title": "Quick marketing hack (Short)", "engagement": "6.9%"},
+        {"title": "Client case study", "engagement": "5.2%"},
+        {"title": "Tool tutorial", "engagement": "4.8%"}
+      ],
+      "weak_posts": [
+        {"title": "Channel trailer update", "engagement": "1.4%"},
+        {"title": "Webinar teaser", "engagement": "1.8%"}
+      ],
+      "countries": {"United States": 43, "United Kingdom": 16, "Canada": 13, "Germany": 11, "Other": 17},
+      "age_groups": {"18-24": 19, "25-34": 36, "35-44": 28, "45+": 17}
+    }
+  }
+}

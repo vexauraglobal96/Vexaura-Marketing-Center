@@ -1,0 +1,16 @@
+[
+  {"id": 1, "name": "James Carter", "business": "BrightPath Consulting", "email": "james.carter@brightpath.example", "source": "Google Ads", "day_offset": -1, "assignee": "Liam", "status": "New"},
+  {"id": 2, "name": "Sophia Martin", "business": "Northwind Studio", "email": "sophia.martin@northwind.example", "source": "LinkedIn", "day_offset": -2, "assignee": "Emma", "status": "Contacted"},
+  {"id": 3, "name": "Michael Brown", "business": "Harbor Fitness", "email": "michael.brown@harborfit.example", "source": "Facebook Ads", "day_offset": -3, "assignee": "Noah", "status": "Qualified"},
+  {"id": 4, "name": "Emily Johnson", "business": "Maple Leaf Bakery", "email": "emily.johnson@mapleleaf.example", "source": "Instagram", "day_offset": -4, "assignee": "Olivia", "status": "Converted"},
+  {"id": 5, "name": "Daniel Schmidt", "business": "Alpen Logistics", "email": "daniel.schmidt@alpenlog.example", "source": "Referral", "day_offset": -5, "assignee": "Liam", "status": "Qualified"},
+  {"id": 6, "name": "Charlotte Dubois", "business": "Atelier Lumiere", "email": "charlotte.dubois@atelier.example", "source": "Email Campaign", "day_offset": -6, "assignee": "Emma", "status": "Contacted"},
+  {"id": 7, "name": "William Thompson", "business": "Thompson Legal Group", "email": "william.thompson@thompsonlegal.example", "source": "Website Form", "day_offset": -7, "assignee": "Noah", "status": "New"},
+  {"id": 8, "name": "Isabella Rossi", "business": "Rossi Interiors", "email": "isabella.rossi@rossiint.example", "source": "Webinar", "day_offset": -9, "assignee": "Olivia", "status": "Converted"},
+  {"id": 9, "name": "Benjamin Clark", "business": "Clark Auto Care", "email": "benjamin.clark@clarkauto.example", "source": "Google Ads", "day_offset": -10, "assignee": "Liam", "status": "Lost"},
+  {"id": 10, "name": "Amelia Wilson", "business": "Wilson Dental Clinic", "email": "amelia.wilson@wilsondental.example", "source": "Facebook Ads", "day_offset": -12, "assignee": "Emma", "status": "Contacted"},
+  {"id": 11, "name": "Lucas Meyer", "business": "Meyer Engineering", "email": "lucas.meyer@meyereng.example", "source": "LinkedIn", "day_offset": -14, "assignee": "Noah", "status": "Qualified"},
+  {"id": 12, "name": "Grace Anderson", "business": "Anderson Realty", "email": "grace.anderson@andersonrealty.example", "source": "Referral", "day_offset": -16, "assignee": "Olivia", "status": "Lost"},
+  {"id": 13, "name": "Henry Walker", "business": "Walker Coffee Roasters", "email": "henry.walker@walkercoffee.example", "source": "Instagram", "day_offset": -18, "assignee": "Liam", "status": "Converted"},
+  {"id": 14, "name": "Zoe Fraser", "business": "Fraser Digital", "email": "zoe.fraser@fraserdigital.example", "source": "Website Form", "day_offset": 0, "assignee": "Emma", "status": "New"}
+]
