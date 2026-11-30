@@ -7,4 +7,4 @@ textColor = "#F1F2FF"
 font = "sans serif"
 
 [server]
-headless = false
+headless = falseheadless = true
